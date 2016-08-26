@@ -19,6 +19,7 @@
 
 #Create a Software folder (optional)
 - `mkdir ~/Software`
+- If you choose to not do this, put packages under vector workspace and ignore all the `ln` commands in future steps.
 
 #Install Freenect2
 - `cd ~/Software`

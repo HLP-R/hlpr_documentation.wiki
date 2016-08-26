@@ -1,4 +1,3 @@
-#**Code standards**:
 
 **Required**:
 - ROS C++: http://wiki.ros.org/CppStyleGuide

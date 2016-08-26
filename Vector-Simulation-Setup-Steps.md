@@ -21,7 +21,7 @@
 - `mkdir ~/Software`
 - If you choose to not do this, put packages under vector workspace and ignore all the `ln` commands in future steps.
 
-#Install Freenect2
+#Install [Freenect2](https://github.com/OpenKinect/libfreenect2)
 - `cd ~/Software`
 - `git clone https://github.com/OpenKinect/libfreenect2.git`
 - `cd libfreenect2`

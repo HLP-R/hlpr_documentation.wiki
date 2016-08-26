@@ -1,6 +1,9 @@
 **Important Notice**: this is a condensed version of setup instructions. For details, refer to [Stanley wiki page for vector](https://github.com/StanleyInnovation/vector_v1/wiki/Setup-Instructions).
 
-#Install ROS
+#System Requirement
+- Ubuntu 14.04 Trusty
+
+#Install [ROS Indigo](http://wiki.ros.org/indigo)
 - `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
 - `sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net --recv-key 0xB01FA116`
 - `sudo apt-get update`
@@ -30,12 +33,10 @@
 - `cmake .. -DCMAKE_INSTALL_PREFIX=~/Software/freenect2 -Dfreenect2_DIR=~/Software/freenect2/lib/cmake/freenect2`
 - `make`
 - `make install`
-- `sudo ln -sf ~/Software/freenect2/lib/cmake/freenect2/freenect2Config.cmake /usr/share/cmake-2.8/Modules/Findfreenect2.cmake `
-
-#Install NLOpt
-- `sudo apt-get install libnlopt-dev`
+- `sudo ln -sf ~/Software/freenect2/lib/cmake/freenect2/freenect2Config.cmake /usr/share/cmake-2.8/Modules/Findfreenect2.cmake ` (make sure to check your cmake version first with `cmake --version`)
 
 #Install Vector 
+- `sudo apt-get install libnlopt-dev`
 - `mkdir -p ~/Software/stanley`
 - `cd ~/Software/stanley`
 - `git clone git@github.com:StanleyInnovation/vector_v1.git`
@@ -101,5 +102,14 @@
 - `roslaunch hlpr_gazebo vector.launch`
 
 
+#Troubleshooting
+- If you get an error about “bad address” when trying to do catkin_make (and you are not on the real robot)
+  + Change your file: ~/vector_ws/src/vector_network/env-hooks/50.vector_network_config.sh 
+  + Change the ROS_IP to export ROS_IP=127.0.0.1 
+- If you get an error about namespaces when launch gazebo see fix here. Listed below:
+  + Specifically, run these commands
+  + `sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu trusty main" > /etc/apt/sources.list.d/gazebo-latest.list'`
+  + `wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -`
+  + Then open up “Software Updater” and update Gazebo
 
 

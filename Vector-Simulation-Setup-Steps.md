@@ -63,6 +63,7 @@
 `
 
 #Install HLP-R Manipulation Stack
+- `sudo apt-get install python-easygui`
 - `sudo apt-get install ros-indigo-ecl-geometry`
 - `sudo apt-get install ros-indigo-moveit-full`
 - `cd ~/Software`

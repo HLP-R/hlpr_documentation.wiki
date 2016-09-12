@@ -68,7 +68,7 @@
 - `sudo apt-get install ros-indigo-moveit-full`
 - `cd ~/Software`
 - `git clone https://bitbucket.org/traclabs/trac_ik.git`
-- `ln -s ~/Software/trac_ik ~/vector_ws/src` **Skip this step if you already have trac_ik ROS package installed**
+- `ln -s ~/Software/trac_ik ~/vector_ws/src` (Skip this step if you already have trac_ik ROS package installed)
 - `git clone -b vector-develop https://github.com/GT-RAIL/wpi_jaco.git`
 - `ln -s ~/Software/wpi_jaco/wpi_jaco_msgs/ ~/vector_ws/src/`
 - `ln -s ~/Software/wpi_jaco/wpi_jaco_wrapper/ ~/vector_ws/src/`

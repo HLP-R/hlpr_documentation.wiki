@@ -5,6 +5,7 @@ This is a somewhat update-to-date version of what topics are started up on the r
 ## Legend
 - **`/bold`** - topics that should exist on both simulation and robot (you want to use these topics)
 - `/regular` - topics that exist only on the robot currently
+- _`/italicized`_ - topics that exist only in simulation (avoid using at all cost unless you only want it to work in simulation)
 
 ## Control Topics
 
@@ -29,6 +30,17 @@ This is a somewhat update-to-date version of what topics are started up on the r
 - **`/vector/joint_states`** - only contains the linear actuator
 - **`/vector/linear_actuator_cmd`**
 
+### Gripper
+- **`/vector/left_gripper/cmd`** - it seems that the real robot only has one joint specified as well (unverified)
+- **`/vector/right_gripper/cmd`** - it seems that the real robot only has one joint specified as well (unverified)
+- **`/vector/right_gripper/joint_states`**
+ - - Similar to above note in that it seems like the state only has “right_robotic_85_left_knuckle_joint” as well
+- **`/vector/right_gripper/stat`** - 
+ - **WARNING**: simulation does not populate fields like `is_ready`, `is_moving`, etc.
+- **`/vector/left_gripper/joint_states`**
+ - Similar to above note in that it seems like the state only has “left_robotic_85_left_knuckle_joint” as well
+- **`/vector/left_gripper/stat`** - 
+ - **WARNING**: simulation does not populate fields like `is_ready`, `is_moving`, etc.
 
 ### Teleop/GUI Topics
 - **`/joy`**: 
@@ -46,6 +58,17 @@ This is a somewhat update-to-date version of what topics are started up on the r
 - **`/vector/teleop/cmd_vel`**
 - **`/vector/manual_override/cmd_vel`**
 
+## Arm
+For the most part - there are no specific topics that we need here because we use `wpi_jaco_wrapper` as our driver for the arm. However, the teleop node will publish to this topics
+- **`/vector/left_arm/cartesian_vel_cmd`**
+- **`/vector/right_arm/cartesian_vel_cmd`**
+
+## Navigation
+- **`/vector/odometry/local_filtered`** - unverified accuracy
+- **`/vector/navigation/cmd_vel`** - should exist on both (unverified)
+- `/vector/vector_driver/parameter_descriptions`
+- `/vector/vector_driver/parameter_updates`
+- **`/vector/waypoint_cmd`**
 
 ## Sensor Topics
 
@@ -129,3 +152,106 @@ This is a somewhat update-to-date version of what topics are started up on the r
 - `/vector/feedback/battery`
 - `/vector/feedback/dynamics`
 
+## Unclear/Unknown currently
+- `/kinect/bond` - links two nodes together (not sure what nodes yet)
+- `/vector/nodelet_manager/bond`
+- _`/calibrated`_
+
+## ROS Specific
+- **`/clock`**
+- **`/rosout`**
+- **`/rosout_agg`**
+- **`/tf`**
+- `/tf_static` - seems like something new as of hydro for tf values that don't change (unclear why it is only on the real robot)
+
+## Gazebo Specific (i.e. don’t expect to have access to them on the real robot)
+- _`/gazebo/link_states`_
+- _`/gazebo/model_states`_
+- _`/gazebo/parameter_descriptions`_
+- _`/gazebo/parameter_updates`_
+- _`/gazebo_ros_control/pid_gains/linear_joint/parameter_descriptions`_
+- _`/gazebo_ros_control/pid_gains/linear_joint/parameter_updates`_
+- _`/gazebo/set_link_state`_
+- _`/gazebo/set_model_state`_
+- _`/gripper_controller/command`_
+- _`/gripper_controller/follow_joint_trajectory/cancel`_
+- _`/gripper_controller/follow_joint_trajectory/feedback`_
+- _`/gripper_controller/follow_joint_trajectory/goal`_
+- _`/gripper_controller/follow_joint_trajectory/result`_
+- _`/gripper_controller/follow_joint_trajectory/status`_
+- _`/gripper_controller/state`_
+- _`/kinect/hd/depth/camera_info`_
+- _`/kinect/hd/image_color/compressed/parameter_descriptions`_
+- _`/kinect/hd/image_color/compressed/parameter_updates`_
+- _`/kinect/hd/image_color/compressedDepth`_
+- _`/kinect/hd/image_color/compressedDepth/parameter_descriptions`_
+- _`/kinect/hd/image_color/compressedDepth/parameter_updates`_
+- _`/kinect/hd/image_color/theora`_
+- _`/kinect/hd/image_color/theora/parameter_descriptions`_
+- _`/kinect/hd/image_color/theora/parameter_updates`_
+- _`/kinect/hd/parameter_descriptions`_
+- _`/kinect/hd/parameter_updates`_
+- _`/kinect/qhd/depth/camera_info`_
+- _`/kinect/qhd/image_color/compressedDepth`_
+- _`/kinect/qhd/image_color/compressedDepth/parameter_descriptions`_
+- _`/kinect/qhd/image_color/compressedDepth/parameter_updates`_
+- _`/kinect/qhd/image_color/compressed/parameter_descriptions`_
+- _`/kinect/qhd/image_color/compressed/parameter_updates`_
+- _`/kinect/qhd/image_color/theora`_
+- _`/kinect/qhd/image_color/theora/parameter_descriptions`_
+- _`/kinect/qhd/image_color/theora/parameter_updates`_
+- _`/kinect/qhd/parameter_descriptions`_
+- _`/kinect/qhd/parameter_updates`_
+- _`/kinect/sd/depth/camera_info`_
+- _`/kinect/sd/image_ir/compressedDepth`_
+- _`/kinect/sd/image_ir/compressedDepth/parameter_descriptions`_
+- _`/kinect/sd/image_ir/compressedDepth/parameter_updates`_
+- _`/kinect/sd/image_ir/compressed/parameter_descriptions`_
+- _`/kinect/sd/image_ir/compressed/parameter_updates`_
+- _`/kinect/sd/image_ir/parameter_descriptions`_
+- _`/kinect/sd/image_ir/parameter_updates`_
+- _`/kinect/sd/image_ir/theora`_
+- _`/kinect/sd/image_ir/theora/parameter_descriptions`_
+- _`/kinect/sd/image_ir/theora/parameter_updates`_
+- _`/linear_actuator_controller/command`_
+- _`/linear_actuator_controller/follow_joint_trajectory/cancel`_
+- _`/linear_actuator_controller/follow_joint_trajectory/feedback`_
+- _`/linear_actuator_controller/follow_joint_trajectory/goal`_
+- _`/linear_actuator_controller/follow_joint_trajectory/result`_
+- _`/linear_actuator_controller/follow_joint_trajectory/status`_
+- _`/linear_actuator_controller/state`_
+- _`/pan_sim_controller/command`_
+- _`/pan_sim_controller/follow_joint_trajectory/cancel`_
+- _`/pan_sim_controller/follow_joint_trajectory/feedback`_
+- _`/pan_sim_controller/follow_joint_trajectory/goal`_
+- _`/pan_sim_controller/follow_joint_trajectory/result`_
+- _`/pan_sim_controller/follow_joint_trajectory/status`_
+- _`/pan_sim_controller/state`_
+- _`/tilt_sim_controller/command`_
+- _`/tilt_sim_controller/follow_joint_trajectory/cancel`_
+- _`/tilt_sim_controller/follow_joint_trajectory/feedback`_
+- _`/tilt_sim_controller/follow_joint_trajectory/goal`_
+- _`/tilt_sim_controller/follow_joint_trajectory/result`_
+- _`/tilt_sim_controller/follow_joint_trajectory/status`_
+- _`/tilt_sim_controller/state`_
+- _`/vector/feedback/ext_imu/accel/parameter_descriptions`_
+- _`/vector/feedback/ext_imu/accel/parameter_updates`_
+- _`/vector/feedback/ext_imu/bias`_
+- _`/vector/feedback/ext_imu/rate/parameter_descriptions`_
+- _`/vector/feedback/ext_imu/rate/parameter_updates`_
+- _`/vector/feedback/ext_imu/yaw/parameter_descriptions`_
+- _`/vector/feedback/ext_imu/yaw/parameter_updates`_
+- _`/vector/right_arm/command`_
+- _`/vector/right_arm/follow_joint_trajectory/cancel`_
+- _`/vector/right_arm/follow_joint_trajectory/feedback`_
+- _`/vector/right_arm/follow_joint_trajectory/goal`_
+- _`/vector/right_arm/follow_joint_trajectory/result`_
+- _`/vector/right_arm/follow_joint_trajectory/status`_
+- _`/vector/right_arm/state`_
+- _`/vector/feedback/sic_imu/accel/parameter_descriptions`_
+- _`/vector/feedback/sic_imu/accel/parameter_updates`_
+- _`/vector/feedback/sic_imu/bias`_
+- _`/vector/feedback/sic_imu/rate/parameter_descriptions`_
+- _`/vector/feedback/sic_imu/rate/parameter_updates`_
+- _`/vector/feedback/sic_imu/yaw/parameter_descriptions`_
+- _`/vector/feedback/sic_imu/yaw/parameter_updates`_

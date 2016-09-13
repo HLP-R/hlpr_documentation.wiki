@@ -13,6 +13,33 @@ This is a somewhat update-to-date version of what topics are started up on the r
  - **WARNING:** The simulation topic is missing some links associated with the gripper. This is due to the use of the plugin that mimics joints. Specifically, the gripper is controlled by just one link `[right/left]_robotiq_85_left_knuckle_joint`. This I believe is the case for both real and fake robot. However, it is not possible to publish mimic'd joints in simulation, so the simulation `joint_states` topic will be missing these links. This means that anytime you plan on using `joint_states`, be sure to look for specific link names, etc. Also `joint_states` has no guarantee on ordering of joints, so do not assume position 4 for example maps to the shoulder.
  - Note: This topic only publishes at 10 Hz
 
+### Pan/Tilt Controllers
+- **`/pan_controller/command`**
+- **`/pan_controller/state`**
+ - Note: sim won’t populate have motor_ids, motor_temps, load, is_moving
+- **`/tilt_controller/command`**
+- **`/tilt_controller/state`**
+ - Note: sim won’t have populate motor_ids, motor_temps, load, is_moving
+- These next topics exist only on the robot but we do not use them typically as well call pan/tilt separately currently.
+ - `/pan_tilt_controller/follow_joint_trajectory/status`
+ - `/pan_tilt_controller/state`
+ - `/vector/pan_tilt/joint_states`
+
+### Teleop/GUI Topics
+- **`/joy`**: 
+ - Note:This is started up by default in simulation. On the real-robot you need to launch from whatever machine has the joystick connected
+- **`/vector/assisted_teleop/cmd_vel`**: Note - not verified, but should exist
+- **`/vector/cmd_vel`**
+- **`/vector/cmd_vel_mux/active`**
+- **`/vector/cmd_vel_mux/parameter_descriptions`**
+- **`/vector/cmd_vel_mux/parameter_updates`**
+- **`/vector/gp_command`**: Gui Interface for navigation - interactive control marker
+- **`/vector/int_marker/cmd_vel`**: Note - not verified, but should exist
+- **`/vector_marker_ctrl/feedback`**: Note - not verified, but should exist
+- **`/vector_marker_ctrl/update`**
+- **`/vector_marker_ctrl/update_full`**
+- **`/vector/teleop/cmd_vel`**
+- **`/vector/manual_override/cmd_vel`**
 
 
 ## Sensor Topics
@@ -74,4 +101,26 @@ This is a somewhat update-to-date version of what topics are started up on the r
 - `/hokuyo_node/parameter_descriptions`
 - `/hokuyo_node/parameter_updates`
 
+#### External IMU ([UM7](http://wiki.ros.org/um7))
+- **`/vector/feedback/ext_imu`**:
+ - **WARNING**: The simulation and real-robot seem to have different `frame_id`. This is still being investigated, but it is due to there not being a good IMU plugin for gazebo. It is also unclear if the incorrect values are negatively impacting SLAM in the simulator
+- `/um7/data`
+- `/um7/mag`
+- `/um7/rpy`
+- `/um7/temperature`
+
+#### SIC Internal IMU
+- **`/vector/feedback/sic_imu`**
+ - Note: same issues with ext_imu
+
+#### Internal Robot Hardware (e.g. temperature, etc.)
+- `/diagnostics`
+- `/motor_states/pan_tilt_port` - voltage/temperature info for pan/tilt
+- `/vector/feedback/faultlog`
+- `/vector/feedback/propulsion` - wheel motor status
+- `/vector/feedback/status`
+- `/vector/feedback/stored_configuration` - see readme on vector github for more details (unclear why it isn’t stored in simulation)
+- `/vector/feedback/active_configuration`
+- `/vector/feedback/battery`
+- `/vector/feedback/dynamics`
 

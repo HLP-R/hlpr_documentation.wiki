@@ -25,6 +25,11 @@ This is a somewhat update-to-date version of what topics are started up on the r
  - `/pan_tilt_controller/state`
  - `/vector/pan_tilt/joint_states`
 
+### Linear Actuator
+- **`/vector/joint_states`** - only contains the linear actuator
+- **`/vector/linear_actuator_cmd`**
+
+
 ### Teleop/GUI Topics
 - **`/joy`**: 
  - Note:This is started up by default in simulation. On the real-robot you need to launch from whatever machine has the joystick connected
@@ -93,7 +98,7 @@ This is a somewhat update-to-date version of what topics are started up on the r
 - `/kinect/sd/image_ir_rect/compressed`
 - **`/kinect/sd/points`**: Actual point cloud
 
-#### Laser topics (this is for one laser)
+### Laser topics (this is for one laser)
 - `/laser_footprint`
 - **`/vector/base_scan`**
  - Note: max values in simulation seem to be much larger than real robot (could just be simulation room)
@@ -101,7 +106,7 @@ This is a somewhat update-to-date version of what topics are started up on the r
 - `/hokuyo_node/parameter_descriptions`
 - `/hokuyo_node/parameter_updates`
 
-#### External IMU ([UM7](http://wiki.ros.org/um7))
+### External IMU ([UM7](http://wiki.ros.org/um7))
 - **`/vector/feedback/ext_imu`**:
  - **WARNING**: The simulation and real-robot seem to have different `frame_id`. This is still being investigated, but it is due to there not being a good IMU plugin for gazebo. It is also unclear if the incorrect values are negatively impacting SLAM in the simulator
 - `/um7/data`
@@ -109,11 +114,11 @@ This is a somewhat update-to-date version of what topics are started up on the r
 - `/um7/rpy`
 - `/um7/temperature`
 
-#### SIC Internal IMU
+### SIC Internal IMU
 - **`/vector/feedback/sic_imu`**
  - Note: same issues with ext_imu
 
-#### Internal Robot Hardware (e.g. temperature, etc.)
+### Internal Robot Hardware (e.g. temperature, etc.)
 - `/diagnostics`
 - `/motor_states/pan_tilt_port` - voltage/temperature info for pan/tilt
 - `/vector/feedback/faultlog`

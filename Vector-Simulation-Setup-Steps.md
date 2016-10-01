@@ -90,7 +90,7 @@ If the output is 'Findfreenect2.cmake', skip this step
 
 #Install HLP-R Simulation stack
 - `cd ~/Software/HLP-R`
-- `git clone -b update_gazebo_plugin git@github.com:HLP-R/hlpr_simulator.git`
+- ` git clone git@github.com:HLP-R/hlpr_simulator.git`
 - `ln -s ~/Software/HLP-R/hlpr_simulator/ ~/vector_ws/src/ `
 
 

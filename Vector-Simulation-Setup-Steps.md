@@ -122,7 +122,6 @@ If the output is 'Findfreenect2.cmake', skip this step
   + Then open up “Software Updater” and update Gazebo
 - If you are trying to use TAB-complete after installing and encounter
 `Warning: error while crawling...`
-  + run `sudo umount /home/<useraccount>/.gvfs
-    sudo rm -rf .gvfs/` replacing <useraccount> with your user account (obviously)
+  + run `sudo umount /home/<useraccount>/.gvfs` then `sudo rm -rf .gvfs/` replacing <useraccount> with your user account (obviously)
 
 

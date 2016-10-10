@@ -98,7 +98,7 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `sudo apt-get install ros-indigo-navigation`
 - `sudo apt-get install ros-indigo-slam-gmapping`
 - For simulation, edit `~/vector_ws/src/vector_v1/vector_common/vector_config/vector_config.sh` and change **line 27** to `export VECTOR_USE_PLATFORM_ODOMETRY=false`
-- WARNING: If gazebo server errors out when running the simulator with a complaint related to tf::TransformBroadcaster() px != 0 (it has to do with gazebo pluggin), then try either of these options:
+- WARNING: If gazebo server errors out when running the simulator with a complaint related to tf::TransformBroadcaster() (it has to do with gazebo pluggin), then try either of these options:
   + Source the above vector_config.sh file above and try running with `VECTOR_USE_PLATFORM_ODOMETRY=true`
   + If it still does, undo the previous changes and clean/rebuild your catkin workspace, then run the simulator.
 

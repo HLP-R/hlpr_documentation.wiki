@@ -49,6 +49,7 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `ln -s ~/Software/stanley/vector_v1/ ~/vector_ws/src/`
 - `vi ~/vector_ws/src/vector_v1/vector_network/env-hooks/50.vector_network_config.sh`
 - For simulation, uncomment `export ROBOT_NETWORK=eth0` and comment out `export ROBOT_NETWORK=br0`
+- Make sure `VECTOR_USE_PLATFORM_ODOMETRY` (line 27) in `~/vector_ws/src/vector_v1/vector_common/vector_config/vector_config.sh` is set to `true`
 - For two arms, edit `~/vector_ws/src/vector_v1/vector_common/vector_config/vector_config.sh` accordingly (set `VECTOR_HAS_TWO_KINOVA_ARMS` and `VECTOR_HAS_TWO_ROBOTIQ_GRIPPERS` to `true`)
 - `cd ~/vector_ws/src`
 - `catkin_init_workspace`

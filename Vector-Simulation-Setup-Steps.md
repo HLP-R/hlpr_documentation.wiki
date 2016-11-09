@@ -71,6 +71,8 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `sudo apt-get install python-easygui`
 - `sudo apt-get install ros-indigo-ecl-geometry`
 - `sudo apt-get install ros-indigo-moveit-full`
+- `sudo apt-get install python-pip'
+- `sudo pip install aenum`
 - `cd ~/Software`
 - `git clone https://bitbucket.org/traclabs/trac_ik.git`
 - `ln -s ~/Software/trac_ik ~/vector_ws/src` (Skip this step if you already have trac_ik ROS package installed)

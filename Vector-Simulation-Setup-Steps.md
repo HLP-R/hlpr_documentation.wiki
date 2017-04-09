@@ -1,9 +1,9 @@
 **Important Notice**: this is a condensed version of setup instructions. For details, refer to [Stanley wiki page for vector](https://github.com/StanleyInnovation/vector_v1/wiki/Setup-Instructions).
 
-#System Requirement
+# System Requirement
 - Ubuntu 14.04 Trusty
 
-#Install [ROS Indigo](http://wiki.ros.org/indigo)
+# Install [ROS Indigo](http://wiki.ros.org/indigo)
 - `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
 - `sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net --recv-key 0xB01FA116`
 - `sudo apt-get update`
@@ -14,14 +14,14 @@
 - `source ~/.bashrc`
 - `sudo apt-get install python-rosinstall`
 
-#Install additional packages
+# Install additional packages
 - `sudo apt-get install ros-indigo-control-toolbox ros-indigo-moveit-core ros-indigo-costmap-2d ros-indigo-move-base ros-indigo-jsk-recognition ros-indigo-controller-manager ros-indigo-gazebo-ros* ros-indigo-hector* ros-indigo-rviz-imu-plugin ros-indigo-robot-pose-ekf ros-indigo-robot-localization ros-indigo-yocs-cmd-vel-mux ros-indigo-joint-*`
 
-#Create a Software folder (optional)
+# Create a Software folder (optional)
 - `mkdir ~/Software`
 - If you choose to not do this, put packages under vector workspace and ignore all the `ln` commands in future steps.
 
-#Install [Freenect2](https://github.com/OpenKinect/libfreenect2)
+# Install [Freenect2](https://github.com/OpenKinect/libfreenect2)
 You should not need to do this if there is another account that has already run these steps. To check, run
 `ls /usr/share/cmake-2.8/Modules/ | grep Findfreenect2 `. 
 If the output is 'Findfreenect2.cmake', skip this step 
@@ -40,7 +40,7 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `make install`
 - `sudo ln -sf ~/Software/freenect2/lib/cmake/freenect2/freenect2Config.cmake /usr/share/cmake-2.8/Modules/Findfreenect2.cmake ` (make sure to check your cmake version first with `cmake --version`)
 
-#Install Vector 
+# Install Vector 
 - `sudo apt-get install libnlopt-dev`
 - `mkdir -p ~/Software/stanley`
 - `cd ~/Software/stanley`
@@ -54,7 +54,7 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `cd ~/vector_ws/src`
 - `catkin_init_workspace`
 
-#Fix for simulation
+# Fix for simulation
 - `sudo gedit /opt/ros/indigo/share/hector_pose_estimation/hector_pose_estimation_nodelets.xml`
 - Paste the following into the file:
 `
@@ -67,7 +67,7 @@ If the output is 'Findfreenect2.cmake', skip this step
 </library>
 `
 
-#Install HLP-R Manipulation Stack
+# Install HLP-R Manipulation Stack
 - `sudo apt-get install python-easygui`
 - `sudo apt-get install ros-indigo-ecl-geometry`
 - `sudo apt-get install ros-indigo-moveit-full`
@@ -91,13 +91,13 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `ln -s ~/Software/HLP-R/hlpr_manipulation/ ~/vector_ws/src/ `
 
 
-#Install HLP-R Simulation stack
+# Install HLP-R Simulation stack
 - `cd ~/Software/HLP-R`
 - ` git clone git@github.com:HLP-R/hlpr_simulator.git`
 - `ln -s ~/Software/HLP-R/hlpr_simulator/ ~/vector_ws/src/ `
 
 
-#Install Navigation Packages
+# Install Navigation Packages
 - `sudo apt-get install ros-indigo-navigation`
 - `sudo apt-get install ros-indigo-slam-gmapping`
 - WARNING: If gazebo server errors out when running the simulator with a complaint related to tf::TransformBroadcaster() (it has to do with gazebo pluggin), then try either of these options:
@@ -105,7 +105,7 @@ If the output is 'Findfreenect2.cmake', skip this step
   + If it still does, undo the previous changes and clean/rebuild your catkin workspace, then run the simulator.
 
 
-#Build and Test
+# Build and Test
 - Open a new terminal or source `~/.bashrc`
 - `cd ~/vector_ws`
 - `catkin_make`
@@ -113,7 +113,7 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `roslaunch hlpr_gazebo vector.launch`
 
 
-#Troubleshooting
+# Troubleshooting
 - If you get an error about “bad address” when trying to do catkin_make (and you are not on the real robot)
   + Change your file: ~/vector_ws/src/vector_network/env-hooks/50.vector_network_config.sh 
   + Change the ROS_IP to export ROS_IP=127.0.0.1 

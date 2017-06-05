@@ -16,8 +16,8 @@ Parsing, loading, and inspecting `.bag` files and folders will now be functional
 
 ## Starting additional services
 To playback or record  keyframes, two action servers must be started. Run the following in new terminals:
-* Playback demonstration action server: `rosrun hlpr_record_demonstration playback_demonstration_action_server.py`
-* Record demonstration action server: `rosrun hlpr_record_demonstration record_demonstration_action_server.py`
+* Playback demonstration action server: `roslaunch hlpr_record_demonstration start_playback_services.launch`
+* Record demonstration action server: `roslaunch hlpr_record_demonstration start_record_services.launch`
 
 ## Parsing, loading, and inspecting `.bag` files
 ![](http://i.imgur.com/rHxHxtY.png)

@@ -3,7 +3,6 @@
 * [ROS Indigo with additional packages installed](https://github.com/HLP-R/hlpr_documentation/wiki/Vector-Simulation-Setup-Steps#install-additional-packages)
 * `sudo apt install ros-indigo-moveit-python ros-indigo-moveit-commander`
 * `hlpr_kinesthetic_teaching` cloned to your workspace's `src/` directory
-* `hlpr_speech` cloned to your workspace's `src/` directory
 * Run `catkin_make` in your workspace root and then `source devel/setup.bash` (if using the default Bash shell)
 
 # Kinesthetic Teaching GUI

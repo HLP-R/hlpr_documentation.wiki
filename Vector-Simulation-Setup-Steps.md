@@ -112,6 +112,8 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `source devel/setup.bash`
 - `roslaunch hlpr_gazebo vector.launch`
 
+# Bringup
+- Once everything is working fine and all components are installed, there is a custom package that pulls together each of these launch files into a single system. The tutorial on this package can be found [here](https://github.com/HLP-R/hlpr_common/wiki/bringup)
 
 # Troubleshooting
 - If you get an error about “bad address” when trying to do catkin_make (and you are not on the real robot)

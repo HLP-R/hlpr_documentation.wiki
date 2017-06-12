@@ -18,8 +18,9 @@ Parsing, loading, and inspecting `.bag` files and folders will now be functional
 
 ## Starting additional services
 To playback or record  keyframes, two action servers must be started. Run the following in new terminals:
-* Playback demonstration action server: `rosrun hlpr_record_demonstration playback_demonstration_action_server.py`
-* Record demonstration action server: `rosrun hlpr_record_demonstration record_demonstration_action_server.py`
+* Playback demonstration action server: `roslaunch hlpr_record_demonstration start_playback_services.launch`
+* Record demonstration action server: `roslaunch hlpr_record_demonstration start_record_services.launch`
+* **Note:** You can also startup all services related to playback and recording by looking at the [hlpr_bringup](https://github.com/HLP-R/hlpr_common/wiki/bringup) wiki, which has a custom launch file with two flags: `kinesthetic_record` and `kinesthetic_playback`. Set these both to true.
 
 ## Parsing, loading, and inspecting `.bag` files
 ![](http://i.imgur.com/iXxhIfy.png)

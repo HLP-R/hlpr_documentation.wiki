@@ -8,19 +8,21 @@
 # Kinesthetic Teaching GUI
 
 ## Launching the Kinesthetic Teaching GUI
-* With a `roscore` started, run `rosrun rqt_kinesthetic_teaching rqt_kinesthetic_teaching`
+* Start a `roscore`
+* If using the simulator, start Gazebo: `roslaunch hlpr_gazebo vector.launch`
+* Start robot services: `roslaunch hlpr_bringup start_robot_services.launch`
+* Launch the GUI: `rosrun rqt_kinesthetic_teaching rqt_kinesthetic_teaching`
     * If the GUI fails to start, you may have to run `rqt --force-discover`
 
 Parsing, loading, and inspecting `.bag` files and folders will now be functional.
 
 ## Starting additional services
 To playback or record  keyframes, two action servers must be started. Run the following in new terminals:
-* Playback demonstration action server: `roslaunch hlpr_record_demonstration start_playback_services.launch`
-* Record demonstration action server: `roslaunch hlpr_record_demonstration start_record_services.launch`
-* Note: You can also startup all services related to playback and recording by looking at the [hlpr_bringup](https://github.com/HLP-R/hlpr_common/wiki/bringup) wiki, which has a custom launch file with two flags: `kinesthetic_record` and `kinesthetic_playback`. Set these both to true.
+* Playback demonstration action server: `rosrun hlpr_record_demonstration playback_demonstration_action_server.py`
+* Record demonstration action server: `rosrun hlpr_record_demonstration record_demonstration_action_server.py`
 
 ## Parsing, loading, and inspecting `.bag` files
-![](http://i.imgur.com/rHxHxtY.png)
+![](http://i.imgur.com/iXxhIfy.png)
 To parse and load a single `.bag` file containing a demonstration, click the open button or enter the path to the file in the text field and press enter. The `.bag` file will then be parsed and the keyframe data contained displayed in a tree format at the bottom.
 
 The tree format is as follows:
@@ -41,7 +43,9 @@ With a folder of `.bag` files open and the playback demonstration action server 
 
 Keyframe recording is enabled by clicking the "Save" button at the top of the window. Optionally, a timestamp can be added to the save file's name by checking the "Add timestamp to new saves" box. The output window will be cleared.
 
-![](http://i.imgur.com/9M3Em4J.png)
+![](http://i.imgur.com/eXw8gMq.png)
+
+### Using the UI to record and save demonstrations
 
 To begin adding keyframes, move the robot to its startig position and click the "Start trajectory" or "Start keyframe" record buttons. The status area at the bottom right will display "Keyframe recording started" and the secondary status above the output window will display "1 keyframe(s) recorded" as the starting position has been recorded as a keyframe.
 
@@ -49,4 +53,10 @@ New keyframes will display in the output window in a similar format to when save
 
 The robot's arm can now be moved. It's position will be continually recorded if a trajectory was started. Otherwise, new keyframes can be added by clicking the "Add keyframe" button.
 
+Clicking the "Open hand" and "Close hand" buttons will open / close the robot's gripper and automatically record a new keyframe.
+
 To end the recording, move the robot to its final position and click the "End" button. A keyframe for the final position will be recorded and the `.bag` file will be written, closed, and then automatically  parsed for immediate inspection and playback.
+
+### Using speech commands to record and save demonstrations hands-free
+
+With a new keyframe recording opened by clicking the "Save" button, speech commands published to the SpeechListener class' speech topic will be read and acted upon. This allows for hands-free control of keyframe recording.

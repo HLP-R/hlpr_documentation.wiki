@@ -2,7 +2,7 @@
 * Ubuntu 14.04 Trusty Tahr
 * [ROS Indigo with additional packages installed](https://github.com/HLP-R/hlpr_documentation/wiki/Vector-Simulation-Setup-Steps#install-additional-packages)
 * `sudo apt install ros-indigo-moveit-python ros-indigo-moveit-commander`
-* `hlpr_kinesthetic_teaching` cloned to your workspace's `src/` directory
+* `hlpr_kinesthetic_teaching` and [`rail_object_locator`](https://github.com/petschekr/rail_object_locator) cloned to your workspace's `src/` directory
 * Run `catkin_make` in your workspace root and then `source devel/setup.bash` (if using the default Bash shell)
 
 # Kinesthetic Teaching GUI
@@ -11,6 +11,7 @@
 * Start a `roscore`
 * If using the simulator, start Gazebo: `roslaunch hlpr_gazebo vector.launch`
 * Start robot services: `roslaunch hlpr_bringup start_robot_services.launch`
+* Start the object locator service: `roslaunch object_location object_location_engine.launch`
 * Launch the GUI: `rosrun rqt_kinesthetic_teaching rqt_kinesthetic_teaching`
     * If the GUI fails to start, you may have to run `rqt --force-discover`
 

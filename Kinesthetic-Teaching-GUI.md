@@ -10,7 +10,7 @@
 ## Launching the Kinesthetic Teaching GUI
 * Start a `roscore`
 * If using the simulator, start Gazebo: `roslaunch hlpr_gazebo vector.launch`
-* Start robot services: `roslaunch hlpr_bringup start_robot_services.launch`
+* Customize and start robot services: `roslaunch hlpr_bringup customize_start_robot_services.launch`
 * Start the object locator service: `roslaunch object_location object_location_engine.launch`
 * Launch the GUI: `rosrun rqt_kinesthetic_teaching rqt_kinesthetic_teaching`
     * If the GUI fails to start, you may have to run `rqt --force-discover`

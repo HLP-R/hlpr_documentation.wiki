@@ -11,6 +11,7 @@
 * Start a `roscore`
 * If using the simulator, start Gazebo: `roslaunch hlpr_gazebo vector.launch`
 * Customize and start robot services: `roslaunch hlpr_bringup customize_start_robot_services.launch`
+   * **Note:** You need to startup all services related to playback and recording. For details how, look at the [hlpr_bringup](https://github.com/HLP-R/hlpr_common/wiki/bringup) wiki, which has a custom launch file with two flags: `kinesthetic_record` and `kinesthetic_playback`. Set these both to true.
 * Start the object locator service: `roslaunch object_location object_location_engine.launch`
 * Launch the GUI: `rosrun rqt_kinesthetic_teaching rqt_kinesthetic_teaching`
     * If the GUI fails to start, you may have to run `rqt --force-discover`
@@ -19,9 +20,9 @@ Parsing, loading, and inspecting `.bag` files and folders will now be functional
 
 ## Starting additional services
 To playback or record  keyframes, two action servers must be started. Run the following in new terminals:
+* You don't need this step if you set the correct flags on the `customize_start_robot_services.launch` file
 * Playback demonstration action server: `roslaunch hlpr_record_demonstration start_playback_services.launch`
 * Record demonstration action server: `roslaunch hlpr_record_demonstration start_record_services.launch`
-* **Note:** You can also startup all services related to playback and recording by looking at the [hlpr_bringup](https://github.com/HLP-R/hlpr_common/wiki/bringup) wiki, which has a custom launch file with two flags: `kinesthetic_record` and `kinesthetic_playback`. Set these both to true.
 
 ## Parsing, loading, and inspecting `.bag` files
 ![](http://i.imgur.com/iXxhIfy.png)

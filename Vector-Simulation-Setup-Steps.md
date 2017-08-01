@@ -89,6 +89,8 @@ If the output is 'Findfreenect2.cmake', skip this step
 - `mkdir HLP-R && cd HLP-R`
 - `git clone git@github.com:HLP-R/hlpr_manipulation.git`
 - `ln -s ~/Software/HLP-R/hlpr_manipulation/ ~/vector_ws/src/ `
+- `git clone -b 7dof git@github.com:GT-RAIL/kinova-ros.git`
+- `ln -s ~/Software/kinova-ros ~/vector_ws/src/ `
 
 
 # Install HLP-R Simulation stack

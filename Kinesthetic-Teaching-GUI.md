@@ -3,6 +3,7 @@
 * [ROS Indigo with additional packages installed](https://github.com/HLP-R/hlpr_documentation/wiki/Vector-Simulation-Setup-Steps#install-additional-packages)
 * `sudo apt install ros-indigo-moveit-python ros-indigo-moveit-commander`
 * `hlpr_kinesthetic_teaching` and [`rail_object_locator`](https://github.com/petschekr/rail_object_locator) cloned to your workspace's `src/` directory
+    * Depends on [`rail_object_detector`](https://github.com/GT-RAIL/rail_object_detector) and [`handle_detector`](https://github.com/petschekr/handle_detector) (`petschekr` fork)
 * If using the playback demonstration action server, you must [install `data_logger_bag`](https://github.com/si-machines/data_logger_bag/wiki/Getting-Started)
 * Run `catkin_make` in your workspace root and then `source devel/setup.bash` (if using the default Bash shell)
 

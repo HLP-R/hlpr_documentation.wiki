@@ -129,8 +129,8 @@ If the output is 'Findfreenect2.cmake', skip this step
 - If you are trying to use TAB-complete after installing and encounter
 `Warning: error while crawling...`
   + run `sudo umount /home/<useraccount>/.gvfs` then `sudo rm -rf .gvfs/` replacing <useraccount> with your user account (obviously)
-- If you get an error about unmet dependencies for libcheese-gtk23 and libcheese7 while installing Freenect2, when running command 'sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f; sudo apt-get install libgl1-mesa-dri-lts-vivid' 
-  + instead run 'sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f; sudo apt-get install libgl1-mesa-dri-lts-vivid libcheese-gtk23 libcheese7 libclutter-1.0-0 libclutter-gtk-1.0-0 libcogl15 libclutter-gst-2.0-0 gstreamer1.0-clutter'
+- If you get an error about unmet dependencies for libcheese-gtk23 and libcheese7 while installing Freenect2, when running command `sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f; sudo apt-get install libgl1-mesa-dri-lts-vivid` 
+  + instead run `sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f; sudo apt-get install libgl1-mesa-dri-lts-vivid libcheese-gtk23 libcheese7 libclutter-1.0-0 libclutter-gtk-1.0-0 libcogl15 libclutter-gst-2.0-0 gstreamer1.0-clutter`
 
 
 

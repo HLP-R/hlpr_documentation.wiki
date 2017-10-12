@@ -24,8 +24,9 @@
 # Install [Freenect2](https://github.com/OpenKinect/libfreenect2)
 You should not need to do this if there is another account that has already run these steps. To check, run
 `ls /usr/share/cmake-2.8/Modules/ | grep Findfreenect2 `. 
-If the output is 'Findfreenect2.cmake', skip this step 
+If the output is 'Findfreenect2.cmake', skip this section. 
 
+**NOTE and read important information below. Do not start installing yet!**
   - These are instructions from the Kinect 2 installation tutorial [here](https://github.com/OpenKinect/libfreenect2/blob/master/README.md). If you use the above link to install Freenect2, **do NOT follow the steps to install CUDA!** This is an optional step that will have you download the wrong NVIDIA drivers, and will cause you to waste a day trying to figure out why your computer has locked you out. **DON'T DO IT!**
   - If you are using 14.04: There is a line under "Install OpenGL" that is `(Ubuntu 14.04 only) sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f; sudo apt-get install libgl1-mesa-dri-lts-vivid (If the last command conflicts with other packages, don't do it.)` **THAT LAST LINE _DOES_ CONFLICT!!** Run this **ONLY**: `sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f`.  Otherwise, you will have the same problem as above, when it uninstalls the window manager.
 

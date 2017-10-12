@@ -26,19 +26,25 @@ You should not need to do this if there is another account that has already run 
 `ls /usr/share/cmake-2.8/Modules/ | grep Findfreenect2 `. 
 If the output is 'Findfreenect2.cmake', skip this step 
 
+  - These are instructions from the Kinect 2 installation tutorial [here](https://github.com/OpenKinect/libfreenect2/blob/master/README.md). If you use the above link to install Freenect2, **do NOT follow the steps to install CUDA!** This is an optional step that will have you download the wrong NVIDIA drivers, and will cause you to waste a day trying to figure out why your computer has locked you out. **DON'T DO IT!**
+  - If you are using 14.04: There is a line under "Install OpenGL" that is `(Ubuntu 14.04 only) sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f; sudo apt-get install libgl1-mesa-dri-lts-vivid (If the last command conflicts with other packages, don't do it.)` **THAT LAST LINE _DOES_ CONFLICT!!** Run this **ONLY**: `sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f`.  Otherwise, you will have the same problem as above, when it uninstalls the window manager.
+
+**To be safe and if you do not need any of the optional dependencies (OpenCL, CUDA, VAAPI, OpenNI2), just follow the steps below:**
+
 - `cd ~/Software`
 - `git clone https://github.com/OpenKinect/libfreenect2.git`
 - `cd libfreenect2`
 - `cd depends; ./download_debs_trusty.sh`
 - `sudo dpkg -i debs/libusb*deb`
 - `sudo apt-get install libturbojpeg libjpeg-turbo8-dev`
-- `sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f; sudo apt-get install libgl1-mesa-dri-lts-vivid`
+- `sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f`
 - `cd ..`
 - `mkdir build && cd build`
 - `cmake .. -DCMAKE_INSTALL_PREFIX=~/Software/freenect2 -Dfreenect2_DIR=~/Software/freenect2/lib/cmake/freenect2`
 - `make`
 - `make install`
 - `sudo ln -sf ~/Software/freenect2/lib/cmake/freenect2/freenect2Config.cmake /usr/share/cmake-2.8/Modules/Findfreenect2.cmake ` (make sure to check your cmake version first with `cmake --version`)
+- `sudo cp ../platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/` (for accessing the Kinect)
 
 # Install Vector 
 - `sudo apt-get install libnlopt-dev`

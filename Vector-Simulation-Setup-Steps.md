@@ -64,15 +64,13 @@ If the output is 'Findfreenect2.cmake', skip this section.
 # Fix for simulation
 - `sudo gedit /opt/ros/indigo/share/hector_pose_estimation/hector_pose_estimation_nodelets.xml`
 - Paste the following into the file:
-`
-<library path="lib/libhector_pose_estimation_nodelet">
+`<library path="lib/libhector_pose_estimation_nodelet">
   <class name="hector_pose_estimation/PoseEstimationNodelet" type="hector_pose_estimation::PoseEstimationNodelet" base_class_type="nodelet::Nodelet">
   <description>
     This nodelet initializes the pose estimation filter with a generic system model driven by IMU measurements only.
   </description>
   </class>
-</library>
-`
+</library>`
 
 # Install HLP-R Manipulation Stack
 - `sudo apt-get install python-easygui`

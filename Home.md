@@ -17,3 +17,4 @@ Welcome to the hlpr_documentation wiki!
 - [Robot and Simulation Topics](https://github.com/HLP-R/hlpr_documentation/wiki/Robot-and-Simulation-Topics)
 - [Coding Standards](https://github.com/HLP-R/hlpr_documentation/wiki/Coding-Standards)
 - [Data Logging](https://github.com/si-machines/data_logger_bag) This repo can be used to easily record and parse ros bag files
+- [Switch from 6-DoF to 7-DoF Jaco2 Arm](https://github.com/HLP-R/hlpr_documentation/wiki/Switching-from-6-DoF-Jaco2-arm-to-7-DoF-Jaco2-arm)

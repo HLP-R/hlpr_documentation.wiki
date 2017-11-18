@@ -3,7 +3,7 @@
 The following is a guide to help you easily switch from the Jaco2 6-DoF arm to the Jaco2 7-DoF arm. This only guides up to the point of simulating the arm in Gazebo. When someone works with the physical arm on the robot, feel free to extend this!
 
 ## Assumptions
-This tutorial assumes you already have the Jaco2 6-DoF code working and are updating to the Jaco2 7-DoF. If you are doing a brand new install of the Jaco2 7-DoF, this might work for you but keep in mind it wasn't written with that assumption. Simply interpret 'updating repos' as 'cloning repos', etc.
+This tutorial assumes you already have the Jaco2 6-DoF code working and are updating to the Jaco2 7-DoF. If you are doing a brand new install of the Jaco2 7-DoF, this might work for you but keep in mind it wasn't written with that assumption. Simply interpret 'updating repos' as 'cloning repos', etc. Additionally, we assume that you are using Prenice robot, so if you are using Gemini or Poli just make sure you look at for the correct branch names.
 
 ## Tutorial
 1. Start by switch to the Jaco2 7-DoF branches for your repos and pulling the latest commit:

@@ -77,8 +77,8 @@ If the output is 'Findfreenect2.cmake', skip this section.
 
 # Install HLP-R Manipulation Stack
 - `sudo apt-get install python-easygui`
-- `sudo apt-get install ros-indigo-ecl-geometry`
-- `sudo apt-get install ros-indigo-moveit-full`
+- `sudo apt-get install ros-$ROS_DISTRO-ecl-geometry`
+- `sudo apt-get install ros-$ROS_DISTRO-moveit-full`
 - `sudo apt-get install python-pip`
 - `sudo pip install aenum`
 - `cd ~/Software`
@@ -108,8 +108,8 @@ If the output is 'Findfreenect2.cmake', skip this section.
 
 
 # Install Navigation Packages
-- `sudo apt-get install ros-indigo-navigation`
-- `sudo apt-get install ros-indigo-slam-gmapping`
+- `sudo apt-get install ros-$ROS_DISTRO-navigation`
+- `sudo apt-get install ros-$ROS_DISTRO-slam-gmapping`
 - WARNING: If gazebo server errors out when running the simulator with a complaint related to tf::TransformBroadcaster() (it has to do with gazebo pluggin), then try either of these options:
   + Source the above vector_config.sh file above and try running with `VECTOR_USE_PLATFORM_ODOMETRY=true`
   + If it still does, undo the previous changes and clean/rebuild your catkin workspace, then run the simulator.

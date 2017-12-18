@@ -42,8 +42,7 @@ If the output is 'Findfreenect2.cmake', skip this section.
 - `sudo dpkg -i debs/libglfw3*deb; sudo apt-get install -f`
 - `cd ..`
 - `mkdir build && cd build`
-- `cmake .. -DCMAKE_INSTALL_PREFIX=~/Software/freenect2 -Dfreenect2_DIR=~/Software/freenect2/lib/cmake/freenect2`
-- `make`
+- `cmake .. -DCMAKE_INSTALL_PREFIX=~/Software/freenect2
 - `make install`
 - `sudo ln -sf ~/Software/freenect2/lib/cmake/freenect2/freenect2Config.cmake /usr/share/cmake-2.8/Modules/Findfreenect2.cmake ` (make sure to check your cmake version first with `cmake --version`)*
 - `sudo cp ../platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/` (for accessing the Kinect)

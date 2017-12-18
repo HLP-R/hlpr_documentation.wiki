@@ -6,14 +6,15 @@ Wstool allows quick pulling of non-rosdep packages from hosted repositories. In 
 ### Installing all hlp-r repos
 Assuming `catkin_ws` is an existing workspace and is properly initialized 
 
+
     $ cd ~/catkin_ws/src/
     $ wget https://raw.githubusercontent.com/HLP-R/hlpr_common/kinetic-devel/rosinstall/kinetic.rosinstall
     $ wstool init ./ kinetic.rosinstall
 
 ### Pulling updates from hlp-r repositories
-     $ cd ~/catkin_ws/src/Assuming `catkin_ws` is an existing workspace and is properly initialized 
-
-    cd into catkin_ws/src/
+Assuming `catkin_ws` is an existing workspace and is properly initialized 
+    
+    $ cd ~/catkin_ws/src/
     $ wget https://raw.githubusercontent.com/HLP-R/hlpr_common/kinetic-devel/rosinstall/kinetic.rosinstall
     $ wstool init ./ kinetic.rosinstall
 

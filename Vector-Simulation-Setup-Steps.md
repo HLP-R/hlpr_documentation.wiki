@@ -15,7 +15,8 @@
 - `sudo apt-get install python-rosinstall`
 
 # Install additional packages
-- `sudo apt-get install ros-indigo-control-toolbox ros-indigo-moveit-core ros-indigo-costmap-2d ros-indigo-move-base ros-indigo-jsk-recognition ros-indigo-controller-manager ros-indigo-gazebo-ros* ros-indigo-hector* ros-indigo-rviz-imu-plugin ros-indigo-robot-pose-ekf ros-indigo-robot-localization ros-indigo-yocs-cmd-vel-mux ros-indigo-joint-*`
+Note that "$ROS_DISTRO" should already be set if ROS is set up correctly.
+- `sudo apt-get install ros-$ROS_DISTRO-control-toolbox ros-$ROS_DISTRO-moveit-core ros-$ROS_DISTRO-costmap-2d ros-$ROS_DISTRO-move-base ros-$ROS_DISTRO-jsk-recognition ros-$ROS_DISTRO-controller-manager ros-$ROS_DISTRO-gazebo-ros* ros-$ROS_DISTRO-hector* ros-$ROS_DISTRO-rviz-imu-plugin ros-$ROS_DISTRO-robot-pose-ekf ros-$ROS_DISTRO-robot-localization ros-$ROS_DISTRO-yocs-cmd-vel-mux ros-$ROS_DISTRO-joint-*`
 
 # Create a Software folder (optional)
 - `mkdir ~/Software`

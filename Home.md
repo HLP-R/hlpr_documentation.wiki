@@ -2,6 +2,7 @@ Welcome to the hlpr_documentation wiki!
 
 # Setup
 - [Vector Simulation Setup Instructions](https://github.com/HLP-R/hlpr_documentation/wiki/Vector-Simulation-Setup-Steps)
+- [Installing HLP-R Codebase Quickly](https://github.com/HLP-R/hlpr_documentation/wiki/Installing-HLP-R-Codebase-with-wstool)
 
 # Package wikis
 - [hlpr_manipulation](https://github.com/HLP-R/hlpr_manipulation/wiki/Getting%20Started)

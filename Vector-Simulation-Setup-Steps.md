@@ -76,6 +76,7 @@ If the output is 'Findfreenect2.cmake', skip this section.
 
 # Install HLP-R Manipulation Stack
 - `sudo apt-get install python-easygui ros-$ROS_DISTRO-ecl-geometry ros-$ROS_DISTRO-moveit-full python-pip`
+If `moveit-full` is not found on Kinetic, use `ros-$ROS_DISTRO-moveit`.
 - `sudo pip install aenum`
 - `cd ~/Software`
 - `git clone https://bitbucket.org/traclabs/trac_ik.git`

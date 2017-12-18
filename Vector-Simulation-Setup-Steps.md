@@ -45,8 +45,10 @@ If the output is 'Findfreenect2.cmake', skip this section.
 - `cmake .. -DCMAKE_INSTALL_PREFIX=~/Software/freenect2 -Dfreenect2_DIR=~/Software/freenect2/lib/cmake/freenect2`
 - `make`
 - `make install`
-- `sudo ln -sf ~/Software/freenect2/lib/cmake/freenect2/freenect2Config.cmake /usr/share/cmake-2.8/Modules/Findfreenect2.cmake ` (make sure to check your cmake version first with `cmake --version`)
+- `sudo ln -sf ~/Software/freenect2/lib/cmake/freenect2/freenect2Config.cmake /usr/share/cmake-2.8/Modules/Findfreenect2.cmake ` (make sure to check your cmake version first with `cmake --version`)*
 - `sudo cp ../platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/` (for accessing the Kinect)
+
+*Note that newer versions of freenect may have the `freenect2Config.cmake` file named as `freenect2.cmake.in` in the root of the libfreenect project folder.
 
 # Install Vector 
 - `sudo apt-get install libnlopt-dev`

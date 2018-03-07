@@ -11,6 +11,11 @@ Assuming `catkin_ws` is an existing workspace and is properly initialized
     $ wget https://raw.githubusercontent.com/HLP-R/hlpr_common/kinetic-devel/rosinstall/kinetic.rosinstall
     $ wstool init ./ kinetic.rosinstall
 
+Installing the required dependencies
+
+
+    $ sudo apt-get install ros-kinetic-joy ros-kinetic-moveit ros-kinetic-map-server ros-kinetic-move-base-msgs -y
+
 ### Pulling updates from hlp-r repositories
 Assuming `catkin_ws` is an existing workspace and is properly initialized 
     

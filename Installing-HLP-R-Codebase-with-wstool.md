@@ -21,17 +21,17 @@ Grab external messages
     $ mkdir Software
 
     1. RAIL_messages [repo](https://github.com/GT-RAIL/rail_manipulation_msgs)
-      - `user@computer:~/Software$ git clone https://github.com/GT-RAIL/rail_manipulation_msgs.git`
-      - `ln -s ~/Software/rail_manipulation_msgs ~/catkin_ws/src/`
+      $ user@computer:~/Software$ git clone https://github.com/GT-RAIL/rail_manipulation_msgs.git
+      $ ln -s ~/Software/rail_manipulation_msgs ~/catkin_ws/src/
     2. Get the `wpi_jaco` packages [repo](https://github.com/GT-RAIL/wpi_jaco). Note: make sure to pull the `vector_develop` branch
-      - `user@computer:~/Software$ git clone -b vector-develop https://github.com/GT-RAIL/wpi_jaco.git`
-      - `ln -s ~/Software/wpi_jaco/wpi_jaco_msgs/ ~/catkin_ws/src/`
-      - `ln -s ~/Software/wpi_jaco/wpi_jaco_wrapper/ ~/catkin_ws/src/`
-      - `ln -s ~/Software/wpi_jaco/jaco_sdk/ ~/catkin_ws/src/`
+      $ user@computer:~/Software$ git clone -b vector-develop https://github.com/GT-RAIL/wpi_jaco.git
+      $ ln -s ~/Software/wpi_jaco/wpi_jaco_msgs/ ~/catkin_ws/src/
+      $ ln -s ~/Software/wpi_jaco/wpi_jaco_wrapper/ ~/catkin_ws/src/
+      $ ln -s ~/Software/wpi_jaco/jaco_sdk/ ~/catkin_ws/src/
     3. Robotic Gripper [repo](https://github.com/StanleyInnovation/robotiq_85_gripper)
-      - `user@computer:~/Software/stanley$ git clone https://github.com/StanleyInnovation/robotiq_85_gripper.git`
-      - `ln -s ~/Software/rail_manipulation_msgs/ ~/catkin_ws/src/`
-      - `ln -s ~/Software/stanley/robotiq_85_gripper/robotiq_85_msgs/ ~/catkin_ws/src/`
+      $ user@computer:~/Software/stanley$ git clone https://github.com/StanleyInnovation/robotiq_85_gripper.git
+      $ ln -s ~/Software/rail_manipulation_msgs/ ~/catkin_ws/src/
+      $ ln -s ~/Software/stanley/robotiq_85_gripper/robotiq_85_msgs/ ~/catkin_ws/src/ 
     
 ### Pulling updates from hlp-r repositories
 Assuming `catkin_ws` is an existing workspace and is properly initialized 

@@ -14,7 +14,7 @@ Assuming `catkin_ws` is an existing workspace and is properly initialized
 
 #### Installing the required dependencies
 
-    $ sudo apt-get install ros-kinetic-joy ros-kinetic-moveit ros-kinetic-map-server ros-kinetic-move-base-msgs ros-kinetic-controller-manager ros-kinetic-ecl-geometry -y
+    $ sudo apt-get install ros-kinetic-joy ros-kinetic-moveit ros-kinetic-trac-ik ros-kinetic-map-server ros-kinetic-move-base-msgs ros-kinetic-controller-manager ros-kinetic-ecl-geometry ros-kinetic-sound-play -y
 
 #### Grab external messages
 cd into root of catkin_ws and create a Software folder
@@ -39,6 +39,11 @@ cd into root of catkin_ws and create a Software folder
     - `git clone https://github.com/StanleyInnovation/robotiq_85_gripper.git`
     - `ln -s ~/Software/rail_manipulation_msgs/ ~/catkin_ws/src/`
     - `ln -s ~/Software/stanley/robotiq_85_gripper/robotiq_85_msgs/ ~/catkin_ws/src/`
+
+4. Agile Grasp [repo](https://github.com/atenpas/agile_grasp.git)
+    
+    - `git clone https://github.com/atenpas/agile_grasp.git`
+    - `ln -s ~/Software/agile_grasp/ ~/catkin_ws/src/`
 
 cd into catkin_ws and compile
     

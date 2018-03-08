@@ -38,7 +38,7 @@ cd into root of catkin_ws and create a Software folder
  
     - `git clone https://github.com/StanleyInnovation/robotiq_85_gripper.git`
     - `ln -s ~/Software/rail_manipulation_msgs/ ~/catkin_ws/src/`
-    - `ln -s ~/Software/stanley/robotiq_85_gripper/robotiq_85_msgs/ ~/catkin_ws/src/`
+    - `ln -s ~/Software/robotiq_85_gripper/robotiq_85_msgs/ ~/catkin_ws/src/`
 
 4. Agile Grasp [repo](https://github.com/atenpas/agile_grasp.git)
     

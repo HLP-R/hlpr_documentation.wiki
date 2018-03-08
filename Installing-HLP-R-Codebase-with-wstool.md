@@ -14,7 +14,7 @@ Assuming `catkin_ws` is an existing workspace and is properly initialized
 
 #### Installing the required dependencies
 
-    $ sudo apt-get install ros-kinetic-joy ros-kinetic-moveit ros-kinetic-trac-ik ros-kinetic-map-server ros-kinetic-move-base-msgs ros-kinetic-controller-manager ros-kinetic-ecl-geometry ros-kinetic-sound-play -y
+    $ sudo apt-get install ros-kinetic-joy ros-kinetic-moveit ros-kinetic-trac-ik ros-kinetic-map-server ros-kinetic-move-base-msgs ros-kinetic-controller-manager ros-kinetic-ecl-geometry ros-kinetic-sound-play ros-kinetic-control-toolbox -y
 
 #### Grab external messages
 cd into root of catkin_ws and create a Software folder

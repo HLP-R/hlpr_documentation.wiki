@@ -40,10 +40,7 @@ cd into root of catkin_ws and create a Software folder
     - `ln -s ~/Software/rail_manipulation_msgs/ ~/catkin_ws/src/`
     - `ln -s ~/Software/robotiq_85_gripper/robotiq_85_msgs/ ~/catkin_ws/src/`
 
-4. Agile Grasp [repo](https://github.com/atenpas/agile_grasp.git)
-    
-    - `git clone https://github.com/atenpas/agile_grasp.git`
-    - `ln -s ~/Software/agile_grasp/ ~/catkin_ws/src/`
+4. Delete `bwi_manipulation` from `bwi_common`
 
 cd into catkin_ws and compile
     

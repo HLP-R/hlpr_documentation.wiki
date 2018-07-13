@@ -17,7 +17,7 @@ Assuming `catkin_ws` is an existing workspace and is properly initialized
     $ sudo apt-get install ros-kinetic-joy ros-kinetic-moveit ros-kinetic-trac-ik ros-kinetic-map-server ros-kinetic-move-base-msgs ros-kinetic-controller-manager ros-kinetic-ecl-geometry ros-kinetic-sound-play ros-kinetic-control-toolbox -y
 
 #### Grab external messages
-cd into root of catkin_ws and create a Software folder
+cd into Home folder and create a Software folder
     
     $ mkdir Software && cd Software
 
@@ -43,7 +43,7 @@ cd into root of catkin_ws and create a Software folder
 
 cd into catkin_ws and compile
     
-   - `cd ~/catkin_ws && caktin_make`
+   - `cd ~/catkin_ws && catkin_make`
     
 ### Pulling updates from hlp-r repositories
 Assuming `catkin_ws` is an existing workspace and is properly initialized 

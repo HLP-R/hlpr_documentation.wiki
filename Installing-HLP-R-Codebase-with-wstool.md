@@ -10,7 +10,7 @@ Assuming `catkin_ws` is an existing workspace and is properly initialized
 
     $ cd ~/catkin_ws/src/
     $ wget https://raw.githubusercontent.com/HLP-R/hlpr_common/kinetic-devel/rosinstall/kinetic.rosinstall
-    $ wstool init ./ kinetic.rosinstall
+    $ wstool init ./kinetic.rosinstall
 
 #### Installing the required dependencies
 

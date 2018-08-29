@@ -1,7 +1,7 @@
 Welcome to the hlpr_documentation wiki!
 
 # Setup
-- [DEPRECATED - Vector Simulation Setup Instructions(https://github.com/HLP-R/hlpr_documentation/wiki/Vector-Simulation-Setup-Steps)
+- [DEPRECATED - Vector Simulation Setup Instructions](https://github.com/HLP-R/hlpr_documentation/wiki/Vector-Simulation-Setup-Steps)
 - [DEPRECATED - Installing HLP-R Codebase using wstool](https://github.com/HLP-R/hlpr_documentation/wiki/Installing-HLP-R-Codebase-with-wstool)
 
 # Package wikis

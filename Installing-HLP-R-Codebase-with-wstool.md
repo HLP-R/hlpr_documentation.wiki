@@ -34,9 +34,9 @@ cd into Home folder and create a Software folder
     - `ln -s ~/Software/wpi_jaco/wpi_jaco_wrapper/ ~/catkin_ws/src/`
     - `ln -s ~/Software/wpi_jaco/jaco_sdk/ ~/catkin_ws/src/`
 
-3. Robotic Gripper [repo](https://github.com/StanleyInnovation/robotiq_85_gripper)
+3. Robotic Gripper [repo](https://github.com/si-machines/robotiq_85_gripper)
  
-    - `git clone https://github.com/StanleyInnovation/robotiq_85_gripper.git`
+    - `git clone https://github.com/si-machines/robotiq_85_gripper.git`
     - `ln -s ~/Software/robotiq_85_gripper/robotiq_85_msgs/ ~/catkin_ws/src/`
 
 4. Delete `bwi_manipulation` from `bwi_common` in your `catkin_ws`

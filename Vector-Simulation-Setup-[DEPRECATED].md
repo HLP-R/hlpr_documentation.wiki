@@ -1,6 +1,6 @@
-**Important Notice**: this is a condensed version of setup instructions. For details, refer to [Stanley wiki page for vector](https://github.com/StanleyInnovation/vector_v1/wiki/Setup-Instructions).
+**DEPRECATION NOTICE - This installation procedure is outdated.**
 
-**These instructions are outdated. There are two new procedures, one for setting up the robot for first-time use, and the other for setting up a new user on the robot.**
+**Important Notice**: this is a condensed version of setup instructions. For details, refer to [Stanley wiki page for vector](https://github.com/StanleyInnovation/vector_v1/wiki/Setup-Instructions).
 
 # System Requirement
 - Ubuntu 14.04 Trusty

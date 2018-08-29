@@ -1,4 +1,4 @@
-# Setting up the codebase quickly and concisely
+**DEPRECATION NOTICE - This installation procedure is outdated.**
 
 ## Grabbing HLP-R specific packages with `wstool`
 Wstool allows quick pulling of non-rosdep packages from hosted repositories. In the following steps we'll setup a kinetic rosinstall file that will make installing and keeping all hlp-r repositories up to date simple.

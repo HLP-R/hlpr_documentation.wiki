@@ -14,6 +14,7 @@ Welcome to the hlpr_documentation wiki!
 # Others
 - [System Launch](https://github.com/HLP-R/hlpr_common/wiki/bringup)
 - [Instructions to Calibrate the Kinova Arm](https://github.com/HLP-R/hlpr_documentation/wiki/Instructions-to-calibrate-the-Kinova-Arm)
+- [Troubleshooting Guide: Jaco arm is unreachable](https://github.com/HLP-R/hlpr_documentation/wiki/Troubleshooting:-Jaco-is-unreachable)
 - [Troubleshooting Guide: Jaco SDK Error](https://github.com/HLP-R/hlpr_documentation/wiki/Troubleshooting-Guide:-Jaco-SDK-Error)
 - [Robot and Simulation Topics](https://github.com/HLP-R/hlpr_documentation/wiki/Robot-and-Simulation-Topics)
 - [Coding Standards](https://github.com/HLP-R/hlpr_documentation/wiki/Coding-Standards)

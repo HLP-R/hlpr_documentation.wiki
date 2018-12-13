@@ -19,7 +19,7 @@ _Ref Document: http://kinovarobotics.com/wp-content/uploads/2015/03/Kinova-SDK-U
 * Zero the torques for all actuators.
 
 ### Parameter Estimation:
-* Run the file gravity_z_estimation.cpp. It will run for 10-15 minutes and generate the parameter file. 
+* Compile and run the gravity estimation code located [here](https://github.com/gt-rail-internal/codebase/tree/master/reza/JACO/7DOF/gravityEstimation). It will run for 10-15 minutes and generate the parameter file. 
 **Note:**  The arm will run on its own, but the **operator must be ready to push estop button** in case the arm collides with itself. In the case of collision, position calibration needs to be done again.
 
 ### **IFF USING** Horizontal Configuration:

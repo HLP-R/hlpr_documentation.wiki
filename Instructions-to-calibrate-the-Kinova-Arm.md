@@ -1,7 +1,8 @@
 _Ref Document: http://kinovarobotics.com/wp-content/uploads/2015/03/Kinova-SDK-User-Guide-1.0.6.pdf_
 
 
-### Install Kinova Jaco2 arm SDK
+### Setup
+* Install the [Kinova Jaco2 arm SDK](https://drive.google.com/file/d/1HjfSddrw1x2Vb9ea7ETgan3KU-ZhIwL1/view?usp=sharing).
 * If the installation throws an error of the permissions: run the commands inside the installSDK64.sh separately on the terminal. Especially,  give the permissions to the ./jaco2Install64_1.0.0 using: `sudo chmod a+x ./jaco2Install64_1.0.0.`
 * Set up the arm vertically by mounting it to a sturdy table.
 

@@ -5,6 +5,7 @@ _Ref Document: http://kinovarobotics.com/wp-content/uploads/2015/03/Kinova-SDK-U
 * Set up the arm vertically by mounting it to a sturdy table.
 * Install the [Kinova Jaco2 arm SDK](https://drive.google.com/file/d/1HjfSddrw1x2Vb9ea7ETgan3KU-ZhIwL1/view?usp=sharing).
 * If the installation throws an error of the permissions: run the commands inside the installSDK64.sh separately on the terminal. Especially,  give the permissions to the ./jaco2Install64_1.0.0 using: `sudo chmod a+x ./jaco2Install64_1.0.0.`
+* If the arm is not detected through the usb interface (`lsusb` should show a device with `22cd`) You may also need to add Kinova's [udev rules](https://github.com/Kinovarobotics/kinova-ros/blob/master/kinova_driver/udev/10-kinova-arm.rules) to `/etc/udev/rules.d/`.
 
 ### Position Calibration
 * Navigate to JACO2SDK/GUI directory and open the development center GUI: `LD_LIBRARY_PATH=/opt/Qt/5.5/gcc_64/lib ./DevelopmentCenter`

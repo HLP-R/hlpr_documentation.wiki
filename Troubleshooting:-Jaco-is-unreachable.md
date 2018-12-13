@@ -10,7 +10,7 @@ If Jacosoft does not respond to the arm being plugged in, re-install the arm fir
 
 2. Power up the arm, and launch Jacosoft. The arm should be detected, and a message in the top-right corner should state ''Boot Loader mode activated: Reprogram your Jaco''. 
 
-3. Download the [firmware .hex file](https://github.com/HLP-R/hlpr_documentation/blob/master/troubleshooting/KR4451_6.1.16_JACO-7DOF-Spherical.hex).
+3. Download the [firmware .hex file](https://github.com/HLP-R/hlpr_documentation/blob/master/troubleshooting/KR4451_6.1.16_JACO-7DOF-Spherical.hex). **Note** this is the firmware file most recently used by the GT RAIL lab for the 7DOF Jaco2 arm. If you are using a different arm or have a custom firmware file, you will need to locate the corresponding .hex file.
 
 4. In the Diagnosis tab of Jacosoft, at the bottom, you will find a ''Update your Jaco'' section. Simply browse the .hex file and send it to the arm with the icon containing the blue arrow. This process should take a minute.
 

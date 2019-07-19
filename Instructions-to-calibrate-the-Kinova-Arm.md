@@ -28,8 +28,16 @@ _Ref Document: http://kinovarobotics.com/wp-content/uploads/2015/03/Kinova-SDK-U
 
 ### **IFF USING** Horizontal Configuration:
 * Set up the arm horizontally on Prentice/Poli
-* Use admittance control mode to move the arm to an upright position, and then command the actuators one at a time to a perfect vertical position. The joint angles should be: 270, 90, 180, 180, 180, 180, 180
-Using the dev center GUI, zero the torque value for only the second actuator
+* Use a Windows machine with the Kinova driver, SDK, and Development Center installed.
+* Connect to the arm using USB.
+* Open the Development Center
+* Verify that the arm is connected (the serial number will appear in the upper right of the development center)
+* Open both the Monitoring and Virtual Joystick panels
+* Using the Virtual Joystick panel, jog the arm to an upright position (pointing up in the world frame) one actuator at a time. The joint angles should be, in order: 270, 90/180/270( depending on arm mounting), 180, 180, 180, 180, 180
+* the goal is for the arm to be pointing up in world space. If you have to deviate from the angles above because the arm is not mounted perfectly, that's fine.
+* Close the Virtual Joystick and Monitoring panels
+* Open the Advanced Settings panel
+* Use the "Torque zero" section to zero the torque value for the second actuator only. Note the Info panel talking about actuator addresses - the joint Address to use is not 1, or 2, but actually 17. So type 17 for the Address and press the Apply button.
 
 ### Transfer Param File
 * Copy over the new ParametersOptimal_Z.txt file to kinova_bringup/launch/config/ on your robot PC

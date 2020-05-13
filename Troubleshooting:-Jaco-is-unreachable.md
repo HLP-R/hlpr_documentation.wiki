@@ -1,10 +1,8 @@
 If you are unable to reach the Jaco arm, the firmware may have become corrupted and needs to be re-installed. Use `lsusb` to confirm that the arm cannot be detected.
 
-If the arm cannot be detected, plug it into a Windows laptop with Jacosoft installed, and see if the software is able to detect the arm (as indicated by the colored circles in the top-right corner of the Jacosoft window). If you do not have the Jacosoft software installed, download it [here](https://drive.google.com/open?id=0B1lFvpSQCcXpSS1GdGFFMGRYVkk).
+If the arm cannot be detected, plug it into a Windows laptop with the Robot Configurator (formerly known as Jacosoft) installed, and see if the software is able to detect the arm (as indicated by the colored circles in the top-right corner of the configurator window). If you do not have the configurator software installed, download it [here](https://drive.google.com/file/d/1PxMQUg08Hcu-w-InhWdfP-KZ1DvLTe0K/view).
 
-**NOTE: Kinova has replaced Jacosoft with the Kinova Software Development Kit.**
-
-If Jacosoft does not respond to the arm being plugged in, re-install the arm firmware using the following steps:
+If the configurator/Jacosoft does not respond to the arm being plugged in, re-install the arm firmware using the following steps:
 
 1. While the arm is powered off, use a paperclip or wire to short-circuit the two pins circled in red in the picture below. The short must stay in place during the procedure. 
 

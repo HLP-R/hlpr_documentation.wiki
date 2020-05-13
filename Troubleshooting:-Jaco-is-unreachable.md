@@ -2,6 +2,8 @@ If you are unable to reach the Jaco arm, the firmware may have become corrupted 
 
 If the arm cannot be detected, plug it into a Windows laptop with Jacosoft installed, and see if the software is able to detect the arm (as indicated by the colored circles in the top-right corner of the Jacosoft window). If you do not have the Jacosoft software installed, download it [here](https://drive.google.com/open?id=0B1lFvpSQCcXpSS1GdGFFMGRYVkk).
 
+**NOTE: Kinova has replaced Jacosoft with the Kinova Software Development Kit.**
+
 If Jacosoft does not respond to the arm being plugged in, re-install the arm firmware using the following steps:
 
 1. While the arm is powered off, use a paperclip or wire to short-circuit the two pins circled in red in the picture below. The short must stay in place during the procedure. 
